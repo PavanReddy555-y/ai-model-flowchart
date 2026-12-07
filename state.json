@@ -1,6 +1,9 @@
 
 {
-  "last_node_id": "START",
   "counter": 0,
-  "seen_models": []
+  "top_last_node": "TOP_START",
+  "company_last_node": {},
+  "seen_models": [],
+  "seen_top_models": [],
+  "company_stats": {}
 }
