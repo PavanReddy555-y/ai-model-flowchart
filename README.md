@@ -513,4 +513,12 @@ flowchart TD
     M0252 --> M0253
     M0254["2026-12-01 | Amazon Ergo<br/>Amazon (United States of ...)<br/>Domain: Language"]
     M0253 --> M0254
+        M0255["2026-06-05 | Gemma 4 31B IT QAT<br/>Google DeepMind (United States of ...)<br/>Domain: Language,Vision,Multimodal"]
+    M0254 --> M0255
+    M0256["2026-12-04 | Qwen4-35B-A3B<br/>Alibaba (China)<br/>Domain: Language,Multimodal,Vision,..."]
+    M0255 --> M0256
+    M0257["2026-12-08 | Muse Ember 1.1<br/>Meta AI (United States of ...)<br/>Domain: Language,Multimodal,Vision,..."]
+    M0256 --> M0257
+    M0258["2026-12-11 | GPT-6.3 Astra<br/>OpenAI (United States of ...)<br/>Domain: Language,Multimodal,Vision,..."]
+    M0257 --> M0258
     %% APPEND_HERE

@@ -1,6 +1,6 @@
 {
-  "last_node_id": "M0254",
-  "counter": 254,
+  "last_node_id": "M0258",
+  "counter": 258,
   "seen_models": [
     "2026-01-19::GLM 4.7 Flash",
     "2026-01-25::Qwen3-Max-Thinking",
@@ -114,6 +114,7 @@
     "2026-06-03::Qwen3.7-Plus",
     "2026-06-03::Reve 2.0",
     "2026-06-04::Nemotron 3 Ultra",
+    "2026-06-05::Gemma 4 31B IT QAT",
     "2026-06-09::Claude Fable 5",
     "2026-06-09::Claude Mythos 5",
     "2026-06-09::North Mini Code",
@@ -255,6 +256,9 @@
     "2026-11-18::Gemini 4 Neon",
     "2026-11-20::Inkling 2 Mini",
     "2026-11-23::GLM-5.4",
-    "2026-12-01::Amazon Ergo"
+    "2026-12-01::Amazon Ergo",
+    "2026-12-04::Qwen4-35B-A3B",
+    "2026-12-08::Muse Ember 1.1",
+    "2026-12-11::GPT-6.3 Astra"
   ]
 }
